@@ -1,0 +1,950 @@
+"aa" = (/turf/Wall,/area)
+"ab" = (/turf/sidewalk/sidewalk2,/area/Randporters/Rand2)
+"ac" = (/turf/Tarmac,/area/Randporters/Rand2)
+"ad" = (/turf/Tarmac/tarmac2,/area/Randporters/Rand2)
+"ae" = (/turf/sidewalk/sidewalk1,/area/Randporters/Rand2)
+"af" = (/turf,/area)
+"ag" = (/turf/Floor,/area)
+"ah" = (/turf/sidewalk/sidewalk2,/area)
+"ai" = (/turf/Tarmac,/area)
+"aj" = (/turf/Tarmac/tarmac2,/area)
+"ak" = (/turf/sidewalk/sidewalk1,/area)
+"al" = (/turf/Start{tag = ""; icon_state = "0,12"},/area)
+"am" = (/turf/Start{tag = ""; icon_state = "1,12"},/area)
+"an" = (/turf/Start{tag = ""; icon_state = "2,12"},/area)
+"ao" = (/turf/Start{tag = ""; icon_state = "3,12"},/area)
+"ap" = (/turf/Start{tag = ""; icon_state = "4,12"},/area)
+"aq" = (/turf/Start{tag = ""; icon_state = "5,12"},/area)
+"ar" = (/turf/Start{tag = ""; icon_state = "6,12"},/area)
+"as" = (/turf/Start{tag = ""; icon_state = "7,12"},/area)
+"at" = (/turf/Start{tag = ""; icon_state = "8,12"},/area)
+"au" = (/turf/Start{tag = ""; icon_state = "9,12"},/area)
+"av" = (/turf/Start{tag = ""; icon_state = "10,12"},/area)
+"aw" = (/turf/Start{tag = ""; icon_state = "11,12"},/area)
+"ax" = (/turf/Start{tag = ""; icon_state = "12,12"},/area)
+"ay" = (/turf/Start{tag = ""; icon_state = "13,12"},/area)
+"az" = (/turf/Start{tag = ""; icon_state = "0,11"},/area)
+"aA" = (/turf/Start{tag = ""; icon_state = "1,11"},/area)
+"aB" = (/turf/Start{tag = ""; icon_state = "2,11"},/area)
+"aC" = (/turf/Start{tag = ""; icon_state = "3,11"},/area)
+"aD" = (/turf/Start{tag = ""; icon_state = "4,11"},/area)
+"aE" = (/turf/Start{tag = ""; icon_state = "5,11"},/area)
+"aF" = (/turf/Start{tag = ""; icon_state = "6,11"},/area)
+"aG" = (/turf/Start{tag = ""; icon_state = "7,11"},/area)
+"aH" = (/turf/Start{tag = ""; icon_state = "8,11"},/area)
+"aI" = (/turf/Start{tag = ""; icon_state = "9,11"},/area)
+"aJ" = (/turf/Start{tag = ""; icon_state = "10,11"},/area)
+"aK" = (/turf/Start{tag = ""; icon_state = "11,11"},/area)
+"aL" = (/turf/Start{tag = ""; icon_state = "12,11"},/area)
+"aM" = (/turf/Start{tag = ""; icon_state = "13,11"},/area)
+"aN" = (/turf,/area/MASTER)
+"aO" = (/turf/Start{tag = ""; icon_state = "0,10"},/area)
+"aP" = (/turf/Start{tag = ""; icon_state = "1,10"},/area)
+"aQ" = (/turf/Start{tag = ""; icon_state = "2,10"},/area)
+"aR" = (/turf/Start{tag = ""; icon_state = "3,10"},/area)
+"aS" = (/turf/Start{tag = ""; icon_state = "4,10"},/area)
+"aT" = (/turf/Start{tag = ""; icon_state = "5,10"},/area)
+"aU" = (/turf/Start{tag = ""; icon_state = "6,10"},/area)
+"aV" = (/turf/Start{tag = ""; icon_state = "7,10"},/area)
+"aW" = (/turf/Start{tag = ""; icon_state = "8,10"},/turf/Join{tag = ""; icon_state = "0,1"},/area)
+"aX" = (/turf/Start{tag = ""; icon_state = "9,10"},/turf/Join{tag = ""; icon_state = "1,1"},/area)
+"aY" = (/turf/Start{tag = ""; icon_state = "10,10"},/turf/Join{tag = ""; icon_state = "2,1"},/area)
+"aZ" = (/turf/Start{tag = ""; icon_state = "11,10"},/area)
+"ba" = (/turf/Start{tag = ""; icon_state = "12,10"},/area)
+"bb" = (/turf/Start{tag = ""; icon_state = "13,10"},/area)
+"bc" = (/turf/Start{tag = ""; icon_state = "0,9"},/area)
+"bd" = (/turf/Start{tag = ""; icon_state = "1,9"},/area)
+"be" = (/turf/Start{tag = ""; icon_state = "2,9"},/area)
+"bf" = (/turf/Start{tag = ""; icon_state = "3,9"},/area)
+"bg" = (/turf/Start{tag = ""; icon_state = "4,9"},/area)
+"bh" = (/turf/Start{tag = ""; icon_state = "5,9"},/area)
+"bi" = (/turf/Start{tag = ""; icon_state = "6,9"},/area)
+"bj" = (/turf/Start{tag = ""; icon_state = "7,9"},/area)
+"bk" = (/turf/Join{tag = ""; icon_state = "0,0"},/area)
+"bl" = (/turf/Join{tag = ""; icon_state = "1,0"},/area)
+"bm" = (/turf/Start{tag = ""; icon_state = "10,9"},/turf/Join{tag = ""; icon_state = "2,0"},/area)
+"bn" = (/turf/Start{tag = ""; icon_state = "11,9"},/area)
+"bo" = (/turf/Start{tag = ""; icon_state = "12,9"},/area)
+"bp" = (/turf/Start{tag = ""; icon_state = "13,9"},/area)
+"bq" = (/turf/Start{tag = ""; icon_state = "0,8"},/area)
+"br" = (/turf/Start{tag = ""; icon_state = "1,8"},/area)
+"bs" = (/turf/Start{tag = ""; icon_state = "2,8"},/area)
+"bt" = (/turf/Start{tag = ""; icon_state = "3,8"},/area)
+"bu" = (/turf/Start{tag = ""; icon_state = "4,8"},/area)
+"bv" = (/turf/Start{tag = ""; icon_state = "5,8"},/area)
+"bw" = (/turf/Start{tag = ""; icon_state = "6,8"},/area)
+"bx" = (/turf/Start{tag = ""; icon_state = "7,8"},/area)
+"by" = (/turf/Start{tag = ""; icon_state = "8,8"},/area)
+"bz" = (/turf/Start{tag = ""; icon_state = "9,8"},/area)
+"bA" = (/turf/Start{tag = ""; icon_state = "10,8"},/area)
+"bB" = (/turf/Start{tag = ""; icon_state = "11,8"},/area)
+"bC" = (/turf/Start{tag = ""; icon_state = "12,8"},/area)
+"bD" = (/turf/Start{tag = ""; icon_state = "13,8"},/area)
+"bE" = (/turf/Start{tag = ""; icon_state = "0,7"},/area)
+"bF" = (/turf/Start{tag = ""; icon_state = "1,7"},/area)
+"bG" = (/turf/Start{tag = ""; icon_state = "2,7"},/area)
+"bH" = (/turf/Start{tag = ""; icon_state = "3,7"},/area)
+"bI" = (/turf/Start{tag = ""; icon_state = "4,7"},/area)
+"bJ" = (/turf/Start{tag = ""; icon_state = "5,7"},/area)
+"bK" = (/turf/Start{tag = ""; icon_state = "6,7"},/area)
+"bL" = (/turf/Start{tag = ""; icon_state = "7,7"},/area)
+"bM" = (/turf/Start{tag = ""; icon_state = "8,7"},/area)
+"bN" = (/turf/Start{tag = ""; icon_state = "9,7"},/area)
+"bO" = (/turf/Start{tag = ""; icon_state = "10,7"},/area)
+"bP" = (/turf/Start{tag = ""; icon_state = "11,7"},/area)
+"bQ" = (/turf/Start{tag = ""; icon_state = "12,7"},/area)
+"bR" = (/turf/Start{tag = ""; icon_state = "13,7"},/area)
+"bS" = (/turf/Start{tag = ""; icon_state = "0,6"},/area)
+"bT" = (/turf/Start{tag = ""; icon_state = "1,6"},/area)
+"bU" = (/turf/Start{tag = ""; icon_state = "2,6"},/area)
+"bV" = (/turf/Start{tag = ""; icon_state = "3,6"},/area)
+"bW" = (/turf/Start{tag = ""; icon_state = "4,6"},/area)
+"bX" = (/turf/Start{tag = ""; icon_state = "5,6"},/area)
+"bY" = (/turf/Start{tag = ""; icon_state = "6,6"},/area)
+"bZ" = (/turf/Start{tag = ""; icon_state = "7,6"},/area)
+"ca" = (/turf/Start{tag = ""; icon_state = "8,6"},/area)
+"cb" = (/turf/Start{tag = ""; icon_state = "9,6"},/area)
+"cc" = (/turf/Start{tag = ""; icon_state = "10,6"},/area)
+"cd" = (/turf/Start{tag = ""; icon_state = "11,6"},/area)
+"ce" = (/turf/Start{tag = ""; icon_state = "12,6"},/area)
+"cf" = (/turf/Start{tag = ""; icon_state = "13,6"},/area)
+"cg" = (/turf/Start{tag = ""; icon_state = "0,5"},/area)
+"ch" = (/turf/Start{tag = ""; icon_state = "1,5"},/area)
+"ci" = (/turf/Start{tag = ""; icon_state = "2,5"},/area)
+"cj" = (/turf/Start{tag = ""; icon_state = "3,5"},/area)
+"ck" = (/turf/Start{tag = ""; icon_state = "4,5"},/area)
+"cl" = (/turf/Start{tag = ""; icon_state = "5,5"},/area)
+"cm" = (/turf/Start{tag = ""; icon_state = "6,5"},/area)
+"cn" = (/turf/Start{tag = ""; icon_state = "7,5"},/area)
+"co" = (/turf/Start{tag = ""; icon_state = "8,5"},/area)
+"cp" = (/turf/Start{tag = ""; icon_state = "9,5"},/area)
+"cq" = (/turf/Start{tag = ""; icon_state = "10,5"},/area)
+"cr" = (/turf/Start{tag = ""; icon_state = "11,5"},/area)
+"cs" = (/turf/Start{tag = ""; icon_state = "12,5"},/area)
+"ct" = (/turf/Start{tag = ""; icon_state = "13,5"},/area)
+"cu" = (/turf/Start{tag = ""; icon_state = "0,4"},/area)
+"cv" = (/turf/Start{tag = ""; icon_state = "1,4"},/area)
+"cw" = (/turf/Start{tag = ""; icon_state = "2,4"},/area)
+"cx" = (/turf/Start{tag = ""; icon_state = "3,4"},/area)
+"cy" = (/turf/Start{tag = ""; icon_state = "4,4"},/area)
+"cz" = (/turf/Start{tag = ""; icon_state = "5,4"},/area)
+"cA" = (/turf/Start{tag = ""; icon_state = "6,4"},/area)
+"cB" = (/turf/Start{tag = ""; icon_state = "7,4"},/area)
+"cC" = (/turf/Start{tag = ""; icon_state = "8,4"},/area)
+"cD" = (/turf/Start{tag = ""; icon_state = "9,4"},/area)
+"cE" = (/turf/Start{tag = ""; icon_state = "10,4"},/area)
+"cF" = (/turf/Start{tag = ""; icon_state = "11,4"},/area)
+"cG" = (/turf/Start{tag = ""; icon_state = "12,4"},/area)
+"cH" = (/turf/Start{tag = ""; icon_state = "13,4"},/area)
+"cI" = (/turf/Start{tag = ""; icon_state = "0,3"},/area)
+"cJ" = (/turf/Start{tag = ""; icon_state = "1,3"},/area)
+"cK" = (/turf/Start{tag = ""; icon_state = "2,3"},/area)
+"cL" = (/turf/Start{tag = ""; icon_state = "3,3"},/area)
+"cM" = (/turf/Start{tag = ""; icon_state = "4,3"},/area)
+"cN" = (/turf/Start{tag = ""; icon_state = "5,3"},/area)
+"cO" = (/turf/Start{tag = ""; icon_state = "6,3"},/area)
+"cP" = (/turf/Start{tag = ""; icon_state = "7,3"},/area)
+"cQ" = (/turf/Start{tag = ""; icon_state = "8,3"},/area)
+"cR" = (/turf/Start{tag = ""; icon_state = "9,3"},/area)
+"cS" = (/turf/Start{tag = ""; icon_state = "10,3"},/area)
+"cT" = (/turf/Start{tag = ""; icon_state = "11,3"},/area)
+"cU" = (/turf/Start{tag = ""; icon_state = "12,3"},/area)
+"cV" = (/turf/Start{tag = ""; icon_state = "13,3"},/area)
+"cW" = (/turf/Start{tag = ""; icon_state = "0,2"},/area)
+"cX" = (/turf/Start{tag = ""; icon_state = "1,2"},/area)
+"cY" = (/turf/Start{tag = ""; icon_state = "2,2"},/area)
+"cZ" = (/turf/Start{tag = ""; icon_state = "3,2"},/area)
+"da" = (/turf/Start{tag = ""; icon_state = "4,2"},/area)
+"db" = (/turf/Start{tag = ""; icon_state = "5,2"},/area)
+"dc" = (/turf/Start{tag = ""; icon_state = "6,2"},/area)
+"dd" = (/turf/Start{tag = ""; icon_state = "7,2"},/area)
+"de" = (/turf/Start{tag = ""; icon_state = "8,2"},/area)
+"df" = (/turf/Start{tag = ""; icon_state = "9,2"},/area)
+"dg" = (/turf/Start{tag = ""; icon_state = "10,2"},/area)
+"dh" = (/turf/Start{tag = ""; icon_state = "11,2"},/area)
+"di" = (/turf/Start{tag = ""; icon_state = "12,2"},/area)
+"dj" = (/turf/Start{tag = ""; icon_state = "13,2"},/area)
+"dk" = (/turf/Start{tag = ""; icon_state = "0,1"},/area)
+"dl" = (/turf/Start{tag = ""; icon_state = "1,1"},/area)
+"dm" = (/turf/Start{tag = ""; icon_state = "2,1"},/area)
+"dn" = (/turf/Start{tag = ""; icon_state = "3,1"},/area)
+"do" = (/turf/Start{tag = ""; icon_state = "4,1"},/area)
+"dp" = (/turf/Start{tag = ""; icon_state = "5,1"},/area)
+"dq" = (/turf/Start{tag = ""; icon_state = "6,1"},/area)
+"dr" = (/turf/Start{tag = ""; icon_state = "7,1"},/area)
+"ds" = (/turf/Start{tag = ""; icon_state = "8,1"},/area)
+"dt" = (/turf/Start{tag = ""; icon_state = "9,1"},/area)
+"du" = (/turf/Start{tag = ""; icon_state = "10,1"},/area)
+"dv" = (/turf/Start{tag = ""; icon_state = "11,1"},/area)
+"dw" = (/turf/Start{tag = ""; icon_state = "12,1"},/area)
+"dx" = (/turf/Start{tag = ""; icon_state = "13,1"},/area)
+"dy" = (/turf/Start{tag = ""; icon_state = "0,0"},/area)
+"dz" = (/turf/Start{tag = ""; icon_state = "1,0"},/area)
+"dA" = (/turf/Start{tag = ""; icon_state = "2,0"},/area)
+"dB" = (/turf/Start{tag = ""; icon_state = "3,0"},/area)
+"dC" = (/turf/Start{tag = ""; icon_state = "4,0"},/area)
+"dD" = (/turf/Start{tag = ""; icon_state = "5,0"},/area)
+"dE" = (/turf/Start{tag = ""; icon_state = "6,0"},/area)
+"dF" = (/turf/Start{tag = ""; icon_state = "7,0"},/area)
+"dG" = (/turf/Start{tag = ""; icon_state = "8,0"},/area)
+"dH" = (/turf/Start{tag = ""; icon_state = "9,0"},/area)
+"dI" = (/turf/Start{tag = ""; icon_state = "10,0"},/area)
+"dJ" = (/turf/Start{tag = ""; icon_state = "11,0"},/area)
+"dK" = (/turf/Start{tag = ""; icon_state = "12,0"},/area)
+"dL" = (/turf/Start{tag = ""; icon_state = "13,0"},/area)
+"dM" = (/turf/Floor,/turf/fire,/area)
+"dN" = (/obj/Keys/BCK,/turf/Floor,/area)
+"dO" = (/turf/Floor,/turf/porters/Holes/H1,/area)
+"dP" = (/turf/Carpet,/obj/splatter,/turf/fire,/area)
+"dQ" = (/obj/splatter,/obj/TurnBased/Combat_Booster,/turf/Carpet,/area)
+"dR" = (/obj/TurnBased/Bullets,/turf/Carpet,/area)
+"dS" = (/obj/TurnBased/Medikit,/turf/Carpet,/area)
+"dT" = (/obj/Player_Corpse,/obj/TurnBased/Medikit,/turf/Carpet,/area)
+"dU" = (/turf/Carpet,/turf/Chair/up,/area)
+"dV" = (/turf/Carpet,/turf/Chair/over,/area)
+"dW" = (/turf/Carpet,/area)
+"dX" = (/obj/splatter,/turf/Carpet,/area)
+"dY" = (/turf/Marble_Floor,/turf/Table/t4,/area)
+"dZ" = (/turf/Marble_Floor,/turf/Table/t8,/area)
+"ea" = (/turf/Marble_Floor,/obj/gore,/turf/Table/t8,/area)
+"eb" = (/turf/Marble_Floor,/turf/Table/t3,/area)
+"ec" = (/turf/Carpet,/turf/Chair/over2,/area)
+"ed" = (/turf/Marble_Floor,/turf/Table/t1,/area)
+"ee" = (/turf/Marble_Floor,/turf/Table/t7,/area)
+"ef" = (/turf/Marble_Floor,/obj/gore,/turf/Table/t7,/area)
+"eg" = (/turf/Marble_Floor,/turf/Table/t2,/area)
+"eh" = (/turf/Wall/WSwall,/area)
+"ei" = (/turf/Floor,/area/Oozehide/Bhide)
+"ej" = (/turf/Wall/WSwall,/area/Oozehide/Bhide)
+"ek" = (/obj/gore,/obj/Corpse/D4,/turf/Carpet,/area)
+"el" = (/turf/Carpet,/turf/Door/d1,/area)
+"em" = (/turf/Marble_Floor,/area)
+"en" = (/turf/Marble_Floor,/turf/Chair/up,/area)
+"eo" = (/turf/Marble_Floor,/turf/Rubble,/area)
+"ep" = (/turf/Carpet,/obj/splatter,/turf/Door/d2,/area)
+"eq" = (/turf/Marble_Floor,/area/Oozehide/Rhide)
+"er" = (/turf/Carpet,/obj/ash,/turf/Rubble,/area)
+"es" = (/turf/Carpet,/turf/fire,/obj/ash,/turf/Rubble,/area)
+"et" = (/obj/splatter,/obj/TurnBased/Medikit,/turf/Carpet,/area)
+"eu" = (/mob/Zombies/zombie3,/turf/Carpet,/area)
+"ev" = (/turf/Carpet,/turf/Door/d2,/area)
+"ew" = (/turf/Marble_Floor,/turf/fire,/area)
+"ex" = (/obj/TurnBased/Fire_Extinguisher,/turf/Marble_Floor,/area)
+"ey" = (/mob/Zombies/zombie,/turf/Carpet,/area)
+"ez" = (/turf/Carpet,/turf/Rubble,/area)
+"eA" = (/obj/Parts,/turf/Carpet,/area)
+"eB" = (/obj/TurnBased/Stimpack,/obj/weapons/Uzi,/turf/Carpet,/area)
+"eC" = (/turf/Marble_Floor,/turf/Chair/over,/area)
+"eD" = (/turf/Carpet,/obj/Corpse/D5,/obj/gore,/turf/Rubble,/area)
+"eE" = (/obj/Corpse/DP,/obj/TurnBased/Grenade,/turf/Carpet,/area)
+"eF" = (/mob/Zombies/zombie2,/turf/Carpet,/area)
+"eG" = (/turf/Marble_Floor,/turf/Door/d2,/area)
+"eH" = (/obj/TurnBased/Medikit,/turf/Floor,/area)
+"eI" = (/turf/Window/w3,/area)
+"eJ" = (/turf/Carpet,/turf/Table/t5,/area)
+"eK" = (/turf/Carpet,/obj/gore,/obj/Corpse/DP,/turf/Rubble,/area)
+"eL" = (/turf/Carpet,/turf/Table/t6,/area)
+"eM" = (/turf/Marble_Floor,/turf/Stool/s4,/area)
+"eN" = (/mob/Zombies/zombie4,/turf/Marble_Floor,/area)
+"eO" = (/turf/Marble_Floor,/turf/Stool/s1,/area)
+"eP" = (/mob/Zombies/zombie,/turf/Marble_Floor,/area)
+"eQ" = (/obj/ash,/obj/TurnBased/Fire_Extinguisher,/turf/Marble_Floor,/area)
+"eR" = (/turf/Floor,/turf/Table/t1,/area)
+"eS" = (/turf/Floor,/turf/Table/t7,/area)
+"eT" = (/turf/Floor,/turf/Table/t2,/area)
+"eU" = (/obj/TurnBased/Medikit,/turf/Marble_Floor,/area)
+"eV" = (/obj/splatter,/mob/Zombies/zombie,/turf/Marble_Floor,/area)
+"eW" = (/obj/Corpse/D1,/obj/gore,/obj/splatter,/turf/Marble_Floor,/area)
+"eX" = (/obj/splatter,/mob/Zombies/zombie2,/turf/Marble_Floor,/area)
+"eY" = (/obj/ash,/turf/Carpet,/area)
+"eZ" = (/obj/TurnBased/Bullets,/turf/Floor,/area)
+"fa" = (/turf/Marble_Floor,/area/Oozehide/Bhide)
+"fb" = (/turf/Marble_Floor,/turf/Door/d1,/area)
+"fc" = (/mob/Zombies/zombie4,/turf/Carpet,/area)
+"fd" = (/turf/Marble_Floor,/turf/Stool/s3,/turf/Stool/s1,/turf/fire,/area)
+"fe" = (/turf/Marble_Floor,/obj/ash,/turf/Stool/s3,/area)
+"ff" = (/turf/Marble_Floor,/turf/Stool/s3,/area)
+"fg" = (/obj/Parts,/turf/Floor,/area)
+"fh" = (/obj/TurnBased/Accuboost,/obj/TurnBased/Accuboost,/turf/Floor,/area)
+"fi" = (/obj/TurnBased/Bullets,/obj/TurnBased/Bullets,/obj/TurnBased/Bullets,/obj/TurnBased/Bullets,/obj/TurnBased/Bullets,/turf/Floor,/area)
+"fj" = (/obj/TurnBased/Combat_Booster,/obj/TurnBased/Combat_Booster,/turf/Floor,/area)
+"fk" = (/obj/TurnBased/Fire_Extinguisher,/obj/TurnBased/Fire_Extinguisher,/turf/Floor,/area)
+"fl" = (/obj/TurnBased/Grenade,/obj/TurnBased/Grenade,/turf/Floor,/area)
+"fm" = (/obj/TurnBased/Stimpack,/obj/TurnBased/Stimpack,/turf/Floor,/area)
+"fn" = (/turf/Window/w4,/area)
+"fo" = (/obj/Locked/Locker,/turf/Wall,/area)
+"fp" = (/obj/weapons/Chainsaw,/turf/Floor,/area)
+"fq" = (/obj/weapons/Flamethrower,/turf/Floor,/area)
+"fr" = (/obj/weapons/Rifle,/turf/Floor,/area)
+"fs" = (/obj/weapons/Grenade_Launcher,/turf/Floor,/area)
+"ft" = (/obj/weapons/Uzi,/turf/Floor,/area)
+"fu" = (/obj/TurnBased/Medikit,/obj/TurnBased/Medikit,/obj/TurnBased/Medikit,/obj/TurnBased/Medikit,/obj/TurnBased/Medikit,/obj/TurnBased/Medikit,/turf/Floor,/area)
+"fv" = (/mob/Zombies/Specter,/turf/Floor,/area)
+"fw" = (/obj/gore,/obj/Player_Corpse,/mob/Zombies/Specter,/turf/Floor,/area)
+"fx" = (/obj/TurnBased/Fire_Extinguisher,/turf/Floor,/area)
+"fy" = (/obj/gore,/turf/Floor,/area)
+"fz" = (/obj/gore,/obj/Corpse/DP,/turf/Floor,/area)
+"fA" = (/mob/Phantomb,/turf/Floor,/area)
+"fB" = (/turf/Floor,/turf/Door/d2,/area)
+"fC" = (/mob/Zombies/zombie3,/turf/Floor,/area)
+"fD" = (/mob/Zombies/zombie4,/turf/Floor,/area)
+"fE" = (/obj/TurnBased/Accuboost,/turf/Floor,/area)
+"fF" = (/mob/Zombies/zombie,/turf/sidewalk/sidewalk0,/area)
+"fG" = (/turf/sidewalk/sidewalk0,/turf/fire,/area)
+"fH" = (/obj/gore,/obj/Player_Corpse,/turf/Floor,/area)
+"fI" = (/obj/ash,/turf/Floor,/area)
+"fJ" = (/obj/Plot/Lh,/turf/Floor,/area)
+"fK" = (/obj/TurnBased/Bullets,/obj/Parts,/turf/Floor,/area)
+"fL" = (/obj/Zombie_Corpse,/obj/gore,/obj/Corpse/DP,/turf/Carpet,/area)
+"fM" = (/obj/Plot/Pr1,/turf/Floor,/area)
+"fN" = (/turf/Floor,/turf/Table/t3,/area)
+"fO" = (/obj/splatter,/mob/Zombies/zombie3,/turf/Floor,/area)
+"fP" = (/obj/splatter,/turf/Floor,/area)
+"fQ" = (/turf/Floor,/mob/Zombies/zombie2,/turf/Door/d1,/area)
+"fR" = (/obj/splatter,/mob/Zombies/Specter,/turf/Carpet,/area)
+"fS" = (/turf/Floor,/mob/Zombies/zombie,/turf/Door/d1,/area)
+"fT" = (/mob/Oozes/Blue_Ooze,/turf/Floor,/area)
+"fU" = (/obj/splatter,/obj/splatter,/turf/Floor,/area)
+"fV" = (/obj/splatter,/obj/Corpse/DP,/turf/Floor,/area)
+"fW" = (/mob/Zombies/zombie,/turf/Floor,/area)
+"fX" = (/obj/Locked/Aleins_House,/turf/Floor,/area)
+"fY" = (/obj/TurnBased/Stimpack,/turf/Floor,/area)
+"fZ" = (/mob/Zombies/zombie2,/turf/Floor,/area)
+"ga" = (/obj/TurnBased/Stimpack,/turf/sidewalk/sidewalk0,/area)
+"gb" = (/turf/sidewalk/sidewalk0,/area)
+"gc" = (/turf/sidewalk/sidewalk4,/area)
+"gd" = (/mob/Zombies/zombie2,/turf/sidewalk/sidewalk4,/area)
+"ge" = (/mob/Zombies/zombie4,/turf/sidewalk/sidewalk4,/area)
+"gf" = (/obj/TurnBased/Grenade,/turf/sidewalk/sidewalk0,/area)
+"gg" = (/turf/Floor,/turf/Rubble,/area)
+"gh" = (/obj/gore,/obj/splatter,/obj/Zombie_Corpse,/obj/TurnBased/Bullets,/turf/Floor,/area)
+"gi" = (/obj/splatter,/turf/sidewalk/sidewalk0,/area)
+"gj" = (/obj/gore,/mob/Zombies/zombie4,/turf/sidewalk/sidewalk4,/area)
+"gk" = (/mob/Zombies/zombie4,/turf/sidewalk/sidewalk0,/area)
+"gl" = (/obj/TurnBased/Bullets,/turf/Tarmac/tarmac3,/area)
+"gm" = (/turf/Tarmac/tarmac3,/area)
+"gn" = (/turf/Tarmac/tarmac3,/turf/fire,/area)
+"go" = (/turf/Tarmac,/turf/fire,/area)
+"gp" = (/mob/Zombies/zombie2,/turf/Tarmac/tarmac3,/area)
+"gq" = (/turf/Floor,/turf/Chair/over2,/area)
+"gr" = (/obj/TurnBased/Medikit,/turf/sidewalk/sidewalk0,/area)
+"gs" = (/mob/Zombies/zombie2,/turf/sidewalk/sidewalk0,/area)
+"gt" = (/obj/splatter,/turf/Tarmac,/area)
+"gu" = (/obj/gore,/turf/Tarmac,/area)
+"gv" = (/obj/splatter,/obj/splatter,/turf/Tarmac,/area)
+"gw" = (/obj/splatter,/obj/splatter,/turf/sidewalk/sidewalk1,/area)
+"gx" = (/mob/Zombies/zombie4,/turf/sidewalk/sidewalk2,/area)
+"gy" = (/mob/Zombies/zombie4,/turf/Tarmac/tarmac2,/area)
+"gz" = (/mob/Zombies/zombie4,/turf/Tarmac,/area)
+"gA" = (/mob/Zombies/zombie2,/turf/Tarmac,/area)
+"gB" = (/mob/Zombies/zombie2,/turf/sidewalk/sidewalk1,/area)
+"gC" = (/obj/TurnBased/Bullets,/turf/sidewalk/sidewalk4,/area)
+"gD" = (/turf/sidewalk/sidewalk6,/area)
+"gE" = (/obj/gore,/obj/Corpse/D5,/turf/Tarmac,/area)
+"gF" = (/turf/sidewalk/sidewalk7,/area)
+"gG" = (/obj/Parts,/turf/Tarmac/tarmac3,/area)
+"gH" = (/mob/Zombies/zombie3,/turf/Tarmac/tarmac3,/area)
+"gI" = (/obj/TurnBased/Bullets,/mob/Zombies/zombie,/turf/Floor,/area)
+"gJ" = (/mob/Zombies/zombie4,/turf/sidewalk/sidewalk1,/area)
+"gK" = (/mob/Zombies/zombie3,/turf/Tarmac,/area)
+"gL" = (/obj/Plot/CD1,/turf/Tarmac/tarmac2,/area)
+"gM" = (/mob/Zombies/zombie,/turf/Tarmac,/area)
+"gN" = (/turf/Tarmac/tarmac8,/area)
+"gO" = (/obj/TurnBased/Bullets,/turf/Tarmac/tarmac7,/area)
+"gP" = (/mob/Zombies/Specter,/turf/Tarmac/tarmac3,/area)
+"gQ" = (/obj/gore,/turf/Tarmac/tarmac3,/area)
+"gR" = (/mob/Zombies/zombie4,/turf/Tarmac/tarmac3,/area)
+"gS" = (/obj/TurnBased/Combat_Booster,/turf/Floor,/area)
+"gT" = (/turf/Floor,/turf/Wall/Iwall,/area)
+"gU" = (/obj/TurnBased/Bullets,/turf/Tarmac,/area)
+"gV" = (/mob/Zombies/zombie2,/turf/Tarmac/tarmac2,/area)
+"gW" = (/obj/TurnBased/Medikit,/turf/sidewalk/sidewalk2,/area)
+"gX" = (/turf/Tarmac/tarmac2,/turf/fire,/area)
+"gY" = (/obj/TurnBased/Stimpack,/turf/Grass,/area)
+"gZ" = (/mob/Zombies/zombie4,/turf/Grass,/area)
+"ha" = (/turf/Grass,/area)
+"hb" = (/obj/TurnBased/Grenade,/turf/Floor,/area)
+"hc" = (/turf/sidewalk/sidewalk4,/turf/fire,/area)
+"hd" = (/obj/Corpse/D3,/turf/sidewalk/sidewalk6,/area)
+"he" = (/turf/sidewalk/sidewalk8,/area)
+"hf" = (/turf/sidewalk/sidewalk3,/area)
+"hg" = (/turf/sidewalk/sidewalk3,/area/Oozehide/Bhide)
+"hh" = (/turf/sidewalk/sidewalk5,/area)
+"hi" = (/obj/gore,/turf/sidewalk/sidewalk4,/area)
+"hj" = (/obj/TurnBased/Stimpack,/turf/sidewalk/sidewalk4,/area)
+"hk" = (/obj/Zombie_Corpse,/obj/splatter,/turf/Tarmac/tarmac2,/area)
+"hl" = (/mob/Zombies/Specter,/turf/Grass,/area)
+"hm" = (/mob/Zombies/zombie3,/turf/Grass,/area)
+"hn" = (/obj/TurnBased/Stimpack,/turf/Tarmac,/area)
+"ho" = (/mob/Phantomb,/turf/Tarmac,/area)
+"hp" = (/obj/TurnBased/Bullets,/turf/Grass,/area)
+"hq" = (/obj/splatter,/obj/gore,/mob/Zombies/zombie,/turf/Tarmac,/area)
+"hr" = (/obj/gore,/mob/Zombies/zombie,/turf/Tarmac,/area)
+"hs" = (/obj/splatter,/turf/Tarmac/tarmac2,/area)
+"ht" = (/obj/TurnBased/Medikit,/turf/Grass,/area)
+"hu" = (/turf/Grass,/turf/Helipad/p1,/area)
+"hv" = (/turf/Grass,/turf/Helipad/p2,/turf/fire,/area)
+"hw" = (/turf/Grass,/turf/Helipad/p3,/mob/Zombies/zombie4,/turf/Rubble,/area)
+"hx" = (/turf/Grass,/turf/fire,/area)
+"hy" = (/obj/weapons/Rifle,/obj/Parts,/turf/Floor,/area)
+"hz" = (/mob/Zombies/zombie,/turf/Tarmac/tarmac7,/area)
+"hA" = (/mob/Zombies/zombie,/turf/Tarmac/tarmac3,/area)
+"hB" = (/obj/Fountain,/turf/Grass,/area)
+"hC" = (/obj/TurnBased/Medikit,/turf/Tarmac/tarmac3,/area)
+"hD" = (/mob/Zombies/zombie2,/turf/Tarmac/tarmac4,/area)
+"hE" = (/obj/Plot/Di1,/turf/Floor,/area)
+"hF" = (/obj/Zombie_Corpse,/obj/splatter,/turf/Tarmac,/area)
+"hG" = (/obj/splatter,/mob/Zombies/zombie,/turf/Tarmac/tarmac2,/area)
+"hH" = (/turf/Grass,/turf/Helipad/p5,/turf/Rubble,/turf/fire,/turf/Rubble,/area)
+"hI" = (/obj/Plot/LMA,/turf/Helipad/p6,/area/Oozehide/Bhide)
+"hJ" = (/turf/Grass,/obj/Plot/MIS,/turf/Helipad/p7,/area/Oozehide/Rhide)
+"hK" = (/turf/Grass,/turf/fire,/turf/Rubble,/area)
+"hL" = (/obj/Player_Corpse,/obj/weapons/Uzi,/turf/Tarmac,/area)
+"hM" = (/obj/TurnBased/Medikit,/turf/Tarmac,/area)
+"hN" = (/turf/Tarmac,/area/Oozehide/Bhide)
+"hO" = (/obj/TurnBased/Medikit,/turf/Tarmac/tarmac2,/area)
+"hP" = (/turf/Grass,/turf/Helipad/p4,/area)
+"hQ" = (/turf/Grass,/turf/Helipad/p9,/turf/fire,/area)
+"hR" = (/turf/Grass,/turf/Helipad/p8,/turf/fire,/turf/Rubble,/area)
+"hS" = (/turf/Marble_Floor,/turf/porters/Holes/H2,/area)
+"hT" = (/obj/TurnBased/Medikit,/turf/sidewalk/sidewalk8,/area)
+"hU" = (/turf/sidewalk/sidewalk5,/area/Oozehide/Bhide)
+"hV" = (/obj/gore,/turf/Tarmac/tarmac2,/area)
+"hW" = (/obj/TurnBased/Medikit,/turf/sidewalk/sidewalk6,/area)
+"hX" = (/obj/splatter,/turf/sidewalk/sidewalk3,/area)
+"hY" = (/obj/gore,/mob/Zombies/zombie,/turf/Floor,/area)
+"hZ" = (/obj/Zombie_Corpse,/turf/Tarmac,/area)
+"ia" = (/mob/Zombies/zombie,/turf/sidewalk/sidewalk1,/area)
+"ib" = (/mob/Phantomb,/turf/Marble_Floor,/area)
+"ic" = (/obj/Parts,/turf/Marble_Floor,/area)
+"id" = (/obj/ash,/turf/Tarmac/tarmac2,/area)
+"ie" = (/mob/Zombies/zombie,/mob/Zombies/zombie4,/turf/Tarmac/tarmac2,/area)
+"if" = (/obj/Locked/Locked_Door,/turf/sidewalk/sidewalk3,/area)
+"ig" = (/obj/TurnBased/Accuboost,/turf/Carpet,/area)
+"ih" = (/mob/Phantomb,/turf/Carpet,/area)
+"ii" = (/obj/TurnBased/Fire_Extinguisher,/turf/Carpet,/area)
+"ij" = (/obj/TurnBased/Medikit,/turf/Tarmac/tarmac5,/area)
+"ik" = (/obj/ash,/turf/Tarmac/tarmac3,/area)
+"il" = (/obj/ash,/turf/Tarmac/tarmac4,/area)
+"im" = (/obj/TurnBased/Grenade,/obj/TurnBased/Grenade,/obj/TurnBased/Grenade,/turf/Floor,/area)
+"in" = (/obj/gore,/obj/Player_Corpse,/obj/weapons/Rifle,/turf/Tarmac/tarmac7,/area)
+"io" = (/mob/Phantomb,/turf/Tarmac/tarmac3,/area)
+"ip" = (/turf/Tarmac/tarmac4,/area)
+"iq" = (/mob/Zombies/zombie,/turf/Tarmac/tarmac2,/area)
+"ir" = (/turf/Tarmac,/mob/Zombies/zombie,/turf/fire,/area)
+"is" = (/turf/sidewalk/sidewalk1,/turf/fire,/area)
+"it" = (/mob/Zombies/zombie2,/turf/Marble_Floor,/area)
+"iu" = (/mob/Zombies/zombie,/turf/sidewalk/sidewalk3,/area)
+"iv" = (/turf/Window,/area)
+"iw" = (/turf/Carpet,/area/Oozehide/Bhide)
+"ix" = (/turf/Window/w2,/area)
+"iy" = (/mob/Zombies/Specter,/turf/Tarmac,/area)
+"iz" = (/obj/ash,/turf/Tarmac,/area)
+"iA" = (/obj/TurnBased/Bullets,/turf/Tarmac/tarmac2,/area)
+"iB" = (/obj/Parts,/turf/Tarmac,/area)
+"iC" = (/turf/Tarmac,/mob/Zombies/zombie4,/turf/fire,/area)
+"iD" = (/turf/Tarmac/tarmac2,/obj/Corpse/D5,/turf/fire,/area)
+"iE" = (/obj/gore,/mob/Zombies/zombie,/turf/sidewalk/sidewalk1,/area)
+"iF" = (/mob/Zombies/Specter,/turf/Marble_Floor,/area)
+"iG" = (/obj/Plot/CAR2,/turf/sidewalk/sidewalk0,/area)
+"iH" = (/mob/Zombies/zombie3,/turf/sidewalk/sidewalk5,/area)
+"iI" = (/obj/splatter,/obj/Plot/Lh2,/turf/Tarmac,/area)
+"iJ" = (/obj/gore,/obj/Player_Corpse,/obj/weapons/Flamethrower,/turf/Tarmac,/area)
+"iK" = (/obj/Corpse/DP,/mob/Zombies/zombie,/turf/sidewalk/sidewalk1,/area)
+"iL" = (/turf/sidewalk/sidewalk2,/area/Oozehide/Bhide)
+"iM" = (/turf/Tarmac,/area/Oozehide/Rhide)
+"iN" = (/turf/Tarmac/tarmac2,/area/Oozehide/Bhide)
+"iO" = (/turf/sidewalk/sidewalk1,/area/Oozehide/Bhide)
+"iP" = (/turf/sidewalk/sidewalk2,/turf/fire,/area)
+"iQ" = (/turf/Tarmac/tarmac5,/area)
+"iR" = (/obj/splatter,/obj/splatter,/turf/Tarmac/tarmac3,/area)
+"iS" = (/obj/splatter,/turf/Tarmac/tarmac3,/area)
+"iT" = (/obj/Player_Corpse,/obj/TurnBased/Grenade,/turf/Tarmac/tarmac4,/area)
+"iU" = (/turf/Tarmac,/obj/Corpse/D5,/mob/Zombies/zombie4,/turf/fire,/area)
+"iV" = (/turf/Tarmac/tarmac2,/mob/Zombies/zombie4,/turf/fire,/area)
+"iW" = (/obj/Locked/Card_Door,/turf/Marble_Floor,/area)
+"iX" = (/mob/Zombies/Specter,/turf/Tarmac/tarmac2,/area)
+"iY" = (/obj/gore,/turf/sidewalk/sidewalk2,/area)
+"iZ" = (/turf/Tarmac/tarmac2,/mob/Zombies/zombie,/mob/Zombies/zombie4,/turf/fire,/area)
+"ja" = (/obj/Zombie_Corpse,/turf/Marble_Floor,/area)
+"jb" = (/obj/Player_Corpse,/mob/Zombies/Specter,/turf/Marble_Floor,/area)
+"jc" = (/mob/Zombies/zombie3,/turf/Marble_Floor,/area)
+"jd" = (/obj/TurnBased/Combat_Booster,/mob/Zombies/zombie3,/turf/sidewalk/sidewalk0,/area)
+"je" = (/turf/Carpet,/turf/fire,/area)
+"jf" = (/mob/Zombies/Specter,/turf/Carpet,/area)
+"jg" = (/obj/weapons/Grenade_Launcher,/turf/Carpet,/area)
+"jh" = (/obj/splatter,/turf/Window/w2,/area)
+"ji" = (/obj/splatter,/turf/Wall/WSwall,/area)
+"jj" = (/obj/ash,/obj/TurnBased/Medikit,/turf/Tarmac/tarmac2,/area/Oozehide/Rhide)
+"jk" = (/turf/sidewalk/sidewalk1,/mob/Zombies/zombie,/turf/fire,/area)
+"jl" = (/obj/Corpse/D2,/turf/Marble_Floor,/area)
+"jm" = (/obj/TurnBased/Bullets,/turf/Marble_Floor,/area)
+"jn" = (/mob/Zombies/zombie3,/turf/sidewalk/sidewalk0,/area)
+"jo" = (/obj/TurnBased/Medikit,/obj/Parts,/turf/Tarmac,/area)
+"jp" = (/obj/splatter,/mob/Zombies/zombie2,/turf/sidewalk/sidewalk0,/area)
+"jq" = (/obj/TurnBased/Medikit,/turf/sidewalk/sidewalk1,/area)
+"jr" = (/obj/Plot/Mr,/turf/Floor,/area)
+"js" = (/obj/splatter,/obj/splatter,/turf/sidewalk/sidewalk0,/area)
+"jt" = (/obj/ash,/obj/TurnBased/Fire_Extinguisher,/turf/sidewalk/sidewalk0,/area)
+"ju" = (/obj/ash,/obj/TurnBased/Bullets,/turf/sidewalk/sidewalk2,/area)
+"jv" = (/obj/ash,/obj/TurnBased/Bullets,/turf/Tarmac/tarmac2,/area)
+"jw" = (/obj/ash,/obj/TurnBased/Medikit,/obj/TurnBased/Medikit,/turf/sidewalk/sidewalk1,/area)
+"jx" = (/obj/ash,/obj/TurnBased/Medikit,/obj/TurnBased/Fire_Extinguisher,/turf/sidewalk/sidewalk0,/area)
+"jy" = (/obj/gore,/turf/sidewalk/sidewalk1,/area)
+"jz" = (/obj/ash,/obj/splatter,/turf/sidewalk/sidewalk0,/area)
+"jA" = (/obj/ash,/turf/sidewalk/sidewalk2,/area)
+"jB" = (/obj/ash,/turf/sidewalk/sidewalk1,/area)
+"jC" = (/obj/ash,/turf/sidewalk/sidewalk0,/area)
+"jD" = (/obj/Player_Corpse,/mob/boom,/turf/Floor,/area)
+"jE" = (/obj/Plot/CAR,/turf/Floor,/area)
+"jF" = (/mob/Zombies/zombie2,/turf/sidewalk/sidewalk7,/area)
+"jG" = (/mob/Phantomb,/turf/Tarmac/tarmac2,/area)
+"jH" = (/turf/Floor,/obj/gore,/turf/Door/d1,/area)
+"jI" = (/obj/splatter,/obj/TurnBased/Fire_Extinguisher,/turf/Floor,/area)
+"jJ" = (/obj/Plot/OR,/turf/sidewalk/sidewalk2,/area)
+"jK" = (/turf/Floor,/area/Oozehide/Rhide)
+"jL" = (/mob/Zombies/zombie3,/turf/Tarmac/tarmac2,/area)
+"jM" = (/obj/ash,/mob/Zombies/zombie4,/turf/Floor,/area)
+"jN" = (/obj/weapons/Flamethrower,/obj/gore,/obj/splatter,/obj/Corpse/DP,/turf/Floor,/area)
+"jO" = (/turf/Carpet,/turf/Table/t7,/area)
+"jP" = (/obj/TurnBased/Bullets,/turf/sidewalk/sidewalk1,/area)
+"jQ" = (/obj/weapons/Uzi,/turf/sidewalk/sidewalk0,/area)
+"jR" = (/obj/weapons/Rifle,/obj/splatter,/turf/Carpet,/area)
+"jS" = (/turf/Carpet,/mob/Zombies/zombie,/turf/Chair/up2,/area)
+"jT" = (/turf/sidewalk/sidewalk0,/turf/Door/d2,/area)
+"jU" = (/turf/sidewalk/sidewalk3,/turf/Door/d2,/area)
+"jV" = (/obj/Corpse/DP,/turf/Floor,/area/Oozehide/Bhide)
+"jW" = (/obj/Parts,/turf/Marble_Floor,/area/Oozehide/Bhide)
+"jX" = (/mob/Zombies/zombie2,/turf/sidewalk/sidewalk3,/area)
+"jY" = (/obj/TurnBased/Grenade,/turf/Marble_Floor,/area)
+"jZ" = (/mob/Oozes/Red_Ooze,/turf/Carpet,/area)
+"ka" = (/obj/Plot/OR2,/turf/Marble_Floor,/area)
+"kb" = (/turf/sidewalk/sidewalk0,/area/Oozehide/Rhide)
+"kc" = (/mob/Zombies/Specter,/turf/sidewalk/sidewalk0,/area)
+"kd" = (/turf/Marble_Floor,/mob/Zombies/Specter,/turf/Door/d1,/area)
+"ke" = (/obj/Corpse/DP,/turf/Carpet,/area)
+"kf" = (/turf/Carpet,/mob/Zombies/zombie4,/turf/fire,/area)
+"kg" = (/turf/Marble_Floor,/turf/Stool/s9,/area)
+"kh" = (/mob/Zombies/zombie,/turf/sidewalk/sidewalk2,/area)
+"ki" = (/obj/TurnBased/Bullets,/turf/sidewalk/sidewalk0,/area)
+"kj" = (/turf/Marble_Floor,/mob/Zombies/zombie4,/turf/fire,/area)
+"kk" = (/obj/Corpse/D5,/turf/Carpet,/area)
+"kl" = (/obj/splatter,/turf/Grass,/area)
+"km" = (/obj/gore,/mob/Oozes/Red_Ooze,/turf/Floor,/area)
+"kn" = (/obj/splatter,/turf/sidewalk/sidewalk2,/area)
+"ko" = (/obj/Locked/Odd_Wall,/turf/Floor,/area)
+"kp" = (/obj/gore,/obj/Corpse/D5,/mob/Zombies/Specter,/turf/Carpet,/area)
+"kq" = (/obj/TurnBased/Bullets,/obj/TurnBased/Medikit,/turf/Carpet,/area)
+"kr" = (/obj/Plot/SW,/turf/Grass,/area)
+"ks" = (/obj/splatter,/obj/Zombie_Corpse,/turf/Grass,/area)
+"kt" = (/obj/Corpse/D4,/turf/Grass,/area)
+"ku" = (/turf/Carpet,/turf/Table/t4,/area)
+"kv" = (/turf/Carpet,/turf/Table/t8,/area)
+"kw" = (/turf/Carpet,/obj/splatter,/turf/Table/t8,/area)
+"kx" = (/turf/Carpet,/turf/Table/t3,/area)
+"ky" = (/turf/Path,/area)
+"kz" = (/obj/gore,/obj/Corpse/D4,/turf/Floor,/area)
+"kA" = (/turf/Carpet,/turf/Table/t1,/turf/Rubble,/area)
+"kB" = (/turf/Carpet,/obj/splatter,/turf/Table/t7,/area)
+"kC" = (/turf/Carpet,/turf/Table/t2,/area)
+"kD" = (/turf/Carpet,/obj/gore,/obj/Corpse/D1,/turf/Chair/over,/area)
+"kE" = (/turf/Tarmac/tarmac2,/area/Oozehide/Rhide)
+"kF" = (/obj/gore,/obj/Corpse/D2,/obj/TurnBased/Fire_Extinguisher,/turf/Carpet,/area)
+"kG" = (/obj/Locked/Lab_Door,/turf/Carpet,/area)
+"kH" = (/obj/gore,/obj/Zombie_Corpse,/turf/sidewalk/sidewalk2,/area)
+"kI" = (/obj/Zombie_Corpse,/turf/Floor,/area/Oozehide/Rhide)
+"kJ" = (/turf/Tarmac,/obj/splatter,/mob/Zombies/zombie4,/turf/fire,/area)
+"kK" = (/turf/Wall,/turf/Rubble,/area)
+"kL" = (/obj/Fountain,/turf/Marble_Floor,/area)
+"kM" = (/obj/splatter,/mob/Zombies/zombie4,/turf/Tarmac/tarmac2,/area)
+"kN" = (/obj/Plot/C,/turf/Carpet,/area)
+"kO" = (/turf/Tarmac/tarmac2,/obj/splatter,/turf/fire,/area)
+"kP" = (/turf/Marble_Floor,/turf/Chair/over2,/area)
+"kQ" = (/obj/TurnBased/Stimpack,/turf/Carpet,/area)
+"kR" = (/turf/END,/area)
+"kS" = (/obj/ash,/mob/Zombies/zombie,/turf/Tarmac,/area)
+"kT" = (/obj/weapons/Uzi,/turf/Tarmac/tarmac2,/area)
+"kU" = (/obj/Corpse/D3,/turf/Marble_Floor,/area)
+"kV" = (/turf/Gunk,/area)
+"kW" = (/obj/Zombie_Corpse,/turf/sidewalk/sidewalk0,/area)
+"kX" = (/obj/ash,/obj/TurnBased/Medikit,/turf/Tarmac/tarmac4,/area)
+"kY" = (/obj/TurnBased/Accuboost,/obj/TurnBased/Accuboost,/obj/TurnBased/Accuboost,/turf/Floor,/area)
+"kZ" = (/obj/TurnBased/Large_Medikit,/obj/TurnBased/Large_Medikit,/obj/TurnBased/Large_Medikit,/obj/TurnBased/Large_Medikit,/obj/TurnBased/Large_Medikit,/obj/TurnBased/Large_Medikit,/obj/TurnBased/Large_Medikit,/obj/TurnBased/Large_Medikit,/obj/TurnBased/Large_Medikit,/obj/TurnBased/Large_Medikit,/turf/Floor,/area)
+"la" = (/turf/Carpet,/turf/fire,/turf/Rubble,/area)
+"lb" = (/turf/Carpet,/turf/Rubble,/obj/Corpse/D5,/obj/gore,/turf/fire,/area)
+"lc" = (/turf/Carpet,/turf/Rubble,/obj/ash,/turf/fire,/area)
+"ld" = (/turf/Carpet,/turf/Rubble,/turf/fire,/area)
+"le" = (/turf/Floor,/turf/Helipad/p1,/turf/fire,/area)
+"lf" = (/turf/Floor,/turf/Helipad/p2,/area)
+"lg" = (/turf/Floor,/turf/Helipad/p3,/area)
+"lh" = (/obj/TurnBased/Grenade,/obj/weapons/Grenade_Launcher,/turf/Floor,/area)
+"li" = (/obj/TurnBased/Combat_Booster,/obj/TurnBased/Combat_Booster,/obj/TurnBased/Combat_Booster,/turf/Floor,/area)
+"lj" = (/obj/TurnBased/Bullet_Pack,/obj/TurnBased/Bullet_Pack,/obj/TurnBased/Bullet_Pack,/obj/TurnBased/Bullet_Pack,/obj/TurnBased/Bullet_Pack,/obj/TurnBased/Bullet_Pack,/obj/TurnBased/Bullet_Pack,/obj/TurnBased/Bullet_Pack,/obj/TurnBased/Bullet_Pack,/obj/TurnBased/Bullet_Pack,/turf/Floor,/area)
+"lk" = (/turf/Carpet,/obj/gore,/turf/Rubble,/area)
+"ll" = (/turf/Carpet,/turf/Rubble,/obj/Zombie_Corpse,/obj/gore,/turf/fire,/area)
+"lm" = (/obj/ash,/obj/splatter,/turf/Carpet,/area)
+"ln" = (/obj/ash,/obj/splatter,/obj/gore,/turf/Carpet,/area)
+"lo" = (/turf/Floor,/turf/Helipad/p5,/area)
+"lp" = (/turf/Helipad/p6,/turf/fire,/area)
+"lq" = (/turf/Floor,/turf/Helipad/p7,/area)
+"lr" = (/turf/WallX,/area)
+"ls" = (/turf/Marble_Floor,/obj/ash,/turf/Rubble,/area)
+"lt" = (/mob/Phantomb,/turf/sidewalk/sidewalk0,/area)
+"lu" = (/obj/TurnBased/Grenade,/obj/TurnBased/Grenade,/obj/TurnBased/Grenade,/obj/TurnBased/Grenade,/obj/TurnBased/Grenade,/obj/TurnBased/Grenade,/turf/Floor,/area)
+"lv" = (/turf/Carpet,/turf/Rubble,/obj/Corpse/DP,/obj/gore,/turf/fire,/area)
+"lw" = (/turf/Floor,/turf/Helipad/p4,/turf/fire,/area)
+"lx" = (/turf/Floor,/turf/Helipad/p9,/area)
+"ly" = (/turf/Floor,/turf/Helipad/p8,/area)
+"lz" = (/turf/Gunk/G4,/area)
+"lA" = (/obj/gore,/turf/Marble_Floor,/area)
+"lB" = (/turf/Carpet,/turf/Rubble,/obj/gore,/turf/fire,/area)
+"lC" = (/obj/gore,/obj/Player_Corpse,/turf/Marble_Floor,/area)
+"lD" = (/obj/Player_Corpse,/turf/Floor,/area)
+"lE" = (/turf/Floor,/obj/gore,/turf/Wall/Iwall,/area)
+"lF" = (/turf/Floor,/obj/TurnBased/Bullets,/turf/Wall/Iwall,/area)
+"lG" = (/obj/gore,/turf/Carpet,/area)
+"lH" = (/turf/Floor,/obj/ash,/turf/Wall/Iwall,/area)
+"lI" = (/obj/Plot/MR,/turf/Floor,/area)
+"lJ" = (/obj/TurnBased/Medikit,/turf/Floor,/area/Oozehide/Bhide)
+"lK" = (/turf/Floor,/turf/Chair/over,/area)
+"lL" = (/turf/Floor,/turf/Chair/up2,/area)
+"lM" = (/obj/gore,/obj/weapons/Flamethrower,/obj/gore,/obj/splatter,/obj/TurnBased/Fire_Extinguisher,/turf/Floor,/area)
+"lN" = (/turf/Path,/turf/Door/d2,/area)
+"lO" = (/obj/TurnBased/Stimpack,/mob/Oozes/Blue_Ooze,/turf/Floor,/area)
+"lP" = (/turf/Path,/turf/porters/Ladders/L2,/area)
+"lQ" = (/turf/Floor,/turf/Chair/up,/area)
+"lR" = (/obj/gore,/obj/TurnBased/Bullets,/turf/Floor,/area/Oozehide/Rhide)
+"lS" = (/turf/Path,/obj/splatter,/turf/Door/d2,/area)
+"lT" = (/obj/Parts,/turf/Path,/area)
+"lU" = (/mob/Zombies/zombie,/turf/Path,/area)
+"lV" = (/obj/splatter,/obj/Player_Corpse,/turf/Path,/area)
+"lW" = (/turf/Gunk/G2,/area)
+"lX" = (/turf/Gunk/G6,/area)
+"lY" = (/turf/Gunk/G3,/area)
+"lZ" = (/turf/Path,/turf/porters/Ladders/L1,/area)
+"ma" = (/mob/Zombies/zombie4,/turf/Path,/area)
+"mb" = (/mob/Zombies/Specter,/turf/Path,/area)
+"mc" = (/turf/Marble_Floor,/turf/Stool/s6,/area)
+"md" = (/turf/Marble_Floor,/turf/Stool/s5,/area)
+"me" = (/turf/Marble_Floor,/turf/Stool/s2,/area)
+"mf" = (/turf/Table/t9,/area)
+"mg" = (/turf/Carpet,/turf/Table/t1,/area)
+"mh" = (/turf/Carpet,/turf/Chair/up2,/area)
+"mi" = (/turf/Marble_Floor,/turf/Stool/s8,/area)
+"mj" = (/turf/Carpet,/turf/Stool/s1,/area)
+"mk" = (/turf/Carpet,/turf/Stool/s2,/area)
+"ml" = (/turf/Carpet,/turf/Stool/s1,/turf/Stool/s3,/area)
+"mm" = (/turf/Carpet,/turf/Stool/s3,/area)
+"mn" = (/turf/Carpet,/turf/Stool/s2,/turf/Stool/s3,/area)
+"mo" = (/turf/Path,/turf/Rubble,/area)
+"mp" = (/mob/Zombies/zombie2,/turf/Path,/area)
+"mq" = (/mob/Zombies/zombie3,/turf/Path,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaabacadacaeaaaaaaaaaaaaaaaaaaaaaaabacadacaeaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagagagagaaahaiajaiakaaagagagagaaagagagagaaahaiajaiakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagagagagaaahaiajaiakaaagagagagaaagagagagaaahaiajaiakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagagagagaaahaiajaiakaaagagagagaaagaaaaaaaaahaiajaiakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagagagaaaaahaiajaiakaaaaagagagaaagagagagagahaiajaiakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagagagagagahaiajaiakagagagagagaaagagagagaaahaiajaiakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagagagaaaaahaiajaiakaaaaagagagaaagagagagaaahaiajaiakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagagagagaaahaiajaiakaaagagagagaaagagagagaaahaiajaiakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagagagagaaahaiajaiakaaagagagagaaagagagagaaahaiajaiakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagagagagaaahaiajaiakaaagagagagaaagagagagaaahaiajaiakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafalamanaoapaqarasatauavawaxayafaf
+aaaaaaaaaaaaahaiajaiakaaaaaaaaaaaaaaaaaaaaaaahaiajaiakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafazaAaBaCaDaEaFaGaHaIaJaKaLaMafaf
+afafafafafaNaNaNaNaNaNaNafafafafafafafafafaNaNaNaNaNaNaNafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaOaPaQaRaSaTaUaVaWaXaYaZbabbafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafbcbdbebfbgbhbibjbkblbmbnbobpafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafbqbrbsbtbubvbwbxbybzbAbBbCbDafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafbEbFbGbHbIbJbKbLbMbNbObPbQbRafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafbSbTbUbVbWbXbYbZcacbcccdcecfafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafcgchcicjckclcmcncocpcqcrcsctafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafcucvcwcxcyczcAcBcCcDcEcFcGcHafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafcIcJcKcLcMcNcOcPcQcRcScTcUcVafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafcWcXcYcZdadbdcdddedfdgdhdidjafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafdkdldmdndodpdqdrdsdtdudvdwdxafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafdydzdAdBdCdDdEdFdGdHdIdJdKdLafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaadMagdNaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaaaafaaagdOdMaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaadPdQdRdSdTdUdVdWdWdWaaafaaaaagaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaadXdYdZdZdZdZeadZebecaaafafaaagaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaaadWedeeeeeeefeeeeegdWaaaaaaaaehaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaeiejdWdWdXdXekdWdWdWdWdWelemenaaehaaeoeoaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaagaaaaaaepaaaaaaaaecdWdWaaemememeqememeoaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaagaaereseteudRaaaaaaevaaaaewemeqeqeqemexaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaagaaeseydXdSezaaaaeueAeBaaewewememememeCaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaagaadRdRdWeDezaaaaeEeFezaaaaaaaaeGaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaeHaaaaaaeIaaaaaaeJdVeKezeLaaeMeMeNeMeMaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaeHaaeOemePemeQaaeReSeSeSeTaaexememeUeoaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaagaaeOeVeWeXemaadMeYdWdSeZaaemfafaeoeoaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaagaaeOemeVemeNfbdWfcdWdWdWfbfafaeUeUeoaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaagaafdfeffffffaaeZdWeAdWeHaaeoeoffffffaaafafafafafafaaaaaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafaafgagageHeHageiagageZagaaaaaaaaaaaaaaeZagfcagdMaaaaaaaaaaaaaaafafafafafafaafhfifjfkflfmaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafaaeZaaaaaafnaafnaaaaaaaaaafoaaaaaaaaaaaaagdWagaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafpfqfrfsftfuaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafaaeiaafvageZeZfveHfwagfvaaeHfxfyfzfAeZaafBevfBaaagfCagfDfxfEaafFfFfFfFfFfGaaagagagagagagaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafaaagaafHfgeZagagagagfIfvaafDfJagaafyfCaafKfLeZaaagfCaafgfDfMaaaaaaaaaaaafFaafNagagagagagaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafaaagaaeHageHagfHfvageZeZaaaaaaaaaafOfPfQfPfRagfSagfgaaaaaaaaaaafafafafaafFaaeTagagagagagaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafaafTaaeHfvagfvfIagageZagaaeHfgfCfUfVaaaafzdXfWaaaadMagagfDfDaaaaaaaaaaaafGaaaaaafXaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafaafvaaaaaaaaaaaafBaaaaaaaafWfYagagaaaaaaaaevaaaaaaaaeZfWfZfraagagbgcgcgcgcgcgcgdgcgegfaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafaaagaaafaaeHggghagagagfxehaaaaeIaaaagigigjgcgcgbgkaaaaeIaaehaagbahglgmgngoajaigmgpgpakaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafaaeHaaafaaeHgqagagfDeZeZfWfYaagrgbgbgsahgtgugvgwgbgbfGfGaaagaagbgxaigogoaigygzaiaigAgBaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafaaaaaaaaaaagaaafaafDfZagfWagagagagfWaagbgCgcgdgDgtajgEgFgcgcgcfGaafvaagbahgmgGgHaiajaigmglgmgBaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafaaggggfveHagehaaehagfDagagaggIagfvagaaahgzaigAaigAajaigtaiaiaigJaaagaagbahaiaigKaigLgMaiaigAgmgngmgNaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafaaggaaaaaaaaaaejaadMagggfZfWageHfZeZaaahaigOgpgmgPglgmgQgmgNaiakaafgaagbahgmgRgmaiajgMgmgmgmakaaaaajaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafaaaaaaaaaaaaaaaaaagSfKgTfWaaaaaaaaaaaafBaaaaaaaaaaahgKajaiaiaiaiaiaigUgVaigJaaehaagbgWaigAaigogXgMaigzaiakaaaaajaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafaagYgZaaeoaahahaaafYhbfDfWaagbgcgchcgcgchcgCgcgcgchdaiajgzhehfhghfhhaiajaigFgchigchjgDgmgmgpgAgXgogmgmgmakaaaahkaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafaahahlhagYhahahmaafpfqgTfgaaahhnaihogMaiaiaiaigMaiaigzajaiakhahphaahaiajgAaihqguhraigMaiaiaigAajaiaaaaaaaaaaaahsaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafaahmhthuhvhwhxhaaahyfsgTfWaaahaihzhAgmgmgRhAhAgmgmglgmajaiakhphBhpahaiajgPhCgmgQgGgpgmgphCgmgmhDaiaaeHfghEaahFhGaiaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaaaaaaaaaaaaaafafaahahahHhIhJhKaaaaaaaaaafWaaahaiajhLaihMaiaiaigMaihNaiajaiakhahphaahaihOaigAaigugUaiaiaiaihNhNaiaiaaeieZagaagMhOaiaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahgogXaiakaaafafaahagZhPhQhRhlaaemhSemejfgaaahgMajgMhThfhfhfhfhfhfhUhNhVaigFgcgcgchWaiajaihehfhfhfhfhfhfhfhfhXhXhXhYeiageZaaaihshZaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahaigXgoiaaaafafaahahlhxhahpaaaaibicemaaaaaaahaigyaiakaaaaaaaaaaaaahaiajaiaiaiaiaihMaiidaiakaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaajaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahgziegMiaaaafafaaaaaaaaaaifaaaaaaeGaaaaafaaahgzgygzakaaigihdWiiaaahaiijgRgmgmgmgmikikilaiakaaimagagaainglglgmiogmgngmgmgmhCglipgNaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahgziqirisaaaaaaaaememitaaemaaafaaiuaaafafaaahgzajgzakiviwdWfcdWixahiyaiaiaigzajgUizizaiaiakaaaaaafDaaiAgzaigziBgohMgtgzaigtaigzajaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahiCiDgMiEgbgbgbaaiFaaemaaemaaafaaiGaaafafaaahaihOaiakaaiwfcdWdWaagbhfhfhfiHizajgAhehfhfhfgbaafDagagaaajgzaiaigzaiiIiJgtgtgtgzaiajaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahiCajhriKgkgbgbivfaaaememeNaaafaafFaaafafaaiLiMiNiMiOaaaadWfcaaaaaaaaaaaaiPgUhOaiakaaaaaaaaaafDaaaaaaiQgmgmgmgmgmgmiRiSiShCgmgmiTaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahiUiVgMiKgbgbgbaaiWaaaaaaaaaaaaaagbaaaaaaaaahaiiXaiakaaeudWdWaadWdWdSiiaaiYaiajhMiOaaeZeZeHaaagagfDaaaaaaaaaaaaaahhajheaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahaiiZiriaaaaaaaaaeNfaemememjaemjbjcemexehjdahgUajaiakaajedWjfdWeydWdWjgjhiYgogVaiakaaeZeHeHaaaaaafPjigiaaafafaaaaahjjakaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahiCiZirjkaaafafaaaaaaaaaaememjljmemjaewehjnahaigVjoakeljeeudWdWdWeydWdRaaiYaiiNaiakaagSfWagaafDagfPaajpaaafafaaaaahidjqaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahgzajgoakaaafafafafafafaaeNaaaaaaeqaaaaaaaaahaihOhMakaajedWdWaadWdWdRdRaaiPgAgVguakaajrfZfWaaagagfOaajsaaaaaaaajtjujvjwjxaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahaiajaiakaaafafaaaaaaaaaaagagagaaemaaaaezixahaiajaiakaaaaaaaaaaaaaaaaaaaaiPgoajgAjyaaaaagaaaaaafIaaaagiehfPfPjijzjAiAjBjCaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahaiajaiakaaafafaajDfZagagjEfvagaafFaaaaezaaahgAajgAjFgdgcgcgcgcgcgcgcgCgcgDgMjGaijyjHfWagfYfZagagjIaagiaaaaaaaaaajJajakaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaaaaaaaaaaaaaafafaafZfEagjKagagfZaagbaaaaezaaahaijLgMaigAaigzgzaiaiaiaiaiaiaiaiiqgUjyaaagagjMagagfPjNaagiaajOjOjOaaahajjPaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahaiajaiaaafafafaaagagagagfZagagaajQaaaadWaaahgKiQglgmgmgmgRgRgmgmgngmhChCgmgmipiyakaaagfCfDagaaaaaaaagijidXjRjSaajTjUjTaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahaiajaiaaafafafaaaaeIaaeIaaaaeIaaaaaaaadVixahaiaiaiaiaiaiaigzgzaiaiaiaiaiaiiyaiaiakaajVagagagagfEfDaagbaaaaaaaaaafadWjWaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahaiajaiaaafafafafaaagaadWdWaaemehdWdWdWdWaagbhfhfjXhfhfhfhhaihsaihehfhfhfhfhfhfhfgbaaaaaaaaaaaaaaaaaagbaaaaaaeUjYjcjZemkaemaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaahaiajaiaaaaafafafaaagehdWdWehemaaaaaaaaaaaaaaaaaaaaaaaaaaahaihsaiakaaaaaaaaaaaaaaaaaakbgbfFgbgbgbgbgbkcaajZkdemfakeeukfememkdaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaaaaaaaehaaaaaaaaaaaaehaaaaaaaaemkgeMaafxagagagagagagfvagaakhaihsaiakgbgbgskigbgbgkgbgbgraaaaaaaaaaaaaaaaaadWaakjemkkdWdWeUjmaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafaaaaagagagagagagagagagaaaaemememaaagklhmhahthahakmfPfPkngMhsaiakaaaaaaaaaaaaaaaaaakoaaaaeckpdWkqdWdXdXdWaaaaememjZemjlaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafaaagaaaaehaaaaaaaaehaaaaememeoaaaghphakrkskthaagagaaahaiajiCakaaeZeZagfCagagagaaagagaaezkukvkvkwkwkxdWaaaaaaemdWemaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafaaagaaemememememixkykyaaemeoeoaagqagagagagagagkzfPaaahgtidgMakaaeZeZagaafCagagaaagagaaezkAjOkBkBjOkCkDaaafaaaaevaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafaaehaaemememaaaaaakykyaaehaaaaaaaaaaaaaaaaaaaaaafPaaahgtkEaiakaaaaaaaaaaagfZagaaagagaaezezezkFiwdWdWkqaaafafaakGaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafaaaaemaaaaememaakykyememkykyaakHaiajaiakaafvagagjKkIaaahkJajaiakaaeHhbagaaagagfCaaagagaaaaaaaaaaaaaaaaaaaaaaaaaadWaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaaaaaaaemememaaaaaaaakyememememkyaaahiBajgtakaafCfgagagagaaahaijGgoakaafreZfZdMagagagaaftftfsfqfpaaewewewewaaaafcdWdWdWdWjfjZaakKaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagehemecdUdWemehkykyememkLkLememaaahaihsaiakaaehaaaaaaaaaaahgokMgoakaaaaaaaaaaaafBaaaaftftfsfqfpaaePemewemezeldWjZdWkNfcdWigelkKaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagehemdWdWdWemehkykyememkLkLememaaahgtajguakaaeZeZaagbgcgcgDizkOaigFgcgcgbaafDagagagaafrfrfsfqfpaakPewemePaaaakQeFdWkRdWeFeAaakKaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaeIaaaaemememaaaaaaaakyememememkyaaahaihVgujyaaeHeHaaahaikSizaikTaiaiaigMakaaehehaaaaaafrfrfsfqfpaaaaicewkUaaaaaaevaaaaaaaaevaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaagdMaaaaemaaaakVkVaakykyememkykyaagbhfhfhfkWaaeHhbaaahhAikikgmkXhCgmgmgmakaaageZaadMaakYkZagaaaaaaaaaaaaaaaaezezezlalbaalcldldjejeaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aalelflgaaaaaakVkVkVaaeIaakykyaaaaehfnaaaaaaaaaalhhbaaahaihMhMgMgMaiaiaiaiakaaehaaaaehaaliljagaaafafafafafafaalkezjelldWeljelmlmlnjeaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aalolplqdMaalrkVkVkVkVkVaakykyaaememememjalsewaaeIaaaalthfhfhfhfhfhfhfhfhfgbaaeHaafDeZaafklufmaaafafafafafafaajeldlvjeezeleYjeeYlnjeaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aalwlxlydMaalrlzkVkVkVkVaaaaaaehaaememlAaaaaaaaaememaaaaaaaaaaaadMagaaaaaaaaaaehaaehehaaaaehaaaaafafafafafafaalBezdWjelBaaezdWjedXjeaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaggdMggagaalraflzkVkVkVkVkVaadWaaemlAlCaadWdWehememaalDagagaglEagagagfygTaglFaggTagagaaaafIaaafafafafafafafaaaaaaaaaaaaaaaaaaaalGaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+aaaaaaaaaaaalrlraflzkVkVkVkVaadWaaevaaaaaadWaaaaaaaaaafEgTgTfvgTlFlHgTaggTagageHgTgTagkofCfvaaafafafafafafafafafafafafafafaadWdWdWaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafaflrlraflzkVkVkVaadWdWdWdWdWdWdWdWdWehemivaglEgTagfyfYfIagaggTfvgTaggTagagaaaaaaaaafafafafafafafafafafafafafafaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafaflrlraflzkVkVaaaaaaaaaaaaaaaaaaaaaaaaaaeZgTgTgTaggTgTgTlEgTaggTagfpagagaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafaflrlraflzkVlrafafafafafafafafafafafaaaaaaaaaaagfvageHagaglIaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafaflrlraflzlrafafafafafafafafafafafafafafafaagTgTgTgTgTgTgTaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafaflrlrlrlrafafafafafafafafafafafafafafafaaaaaaaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+"}
+
+(1,1,2) = {"
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafaflrlrlrlrlrlrlrlrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafaflrlJeigqlrfxaglrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafaflreiagagfgagfWlrlrlrlrlrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafaflraglKaglragagagagagfClrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafaflrfCagaglrlrageiagagaglrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafaflrlrlraglrlrlrlrlrfCaglLlrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafaflrlMagagfDlrlrlrlrlNlrlrlrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafaflrlOjKfPaglrlrlPkVkylrlrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafaflrlQagfPlRlrkykykVkykylrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafaflrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlSlrlrkykVkVkVkylrlrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafaflrkykykykykylTkykylUkykykykylrlVkykykykVkVkVkylTlrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafaflrkylWlWlWlWlWlXlXlXlXlXlXkylXlXlXlXlXlYlYlYlYkylrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafaflrkylZlYlrlWlWlYlXlXlXlXlXkylXlXlXlXlXlXlYlYlYkylrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafaflrkylWlWlWlWlYlYlYlXlXlXlXkylXlXlXlXlXlXlXlYlYkylrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafaflrkymakykykykVkVkVlUkykykykykymbkykykykykykykykylrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafaflrlrlrlrlrlrlzlrlzlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrlrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafaflraflraflrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafaflrlrlrlrlrafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaaafnfnfnaaaaaaememememafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaezezdWdUdWdWdWaaemmcmdemafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaezdWkukvkxdWdWaaemmeeOemafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafivdWdWeJmfeLdWdWixemmeeOemafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafivdWeceJmfeLdWdWixemmeeOemafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafivdWeceJmfeLdVdWixemmeeOemafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafaaaaaaaaagaaaaaaaaaaaaafafafafafaadWdWeJmfeLdWdWaaemmeeOemafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafaaagagagagagagagagagaaafafafafafaadWdWmgjOkCdVdWaaemmeeOemafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafaaagagagagagagagagagaaafafafafafaadWdWdWmhdWdWezaaemkgmiemafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafaaagagagagagagagagagaaafafafafafaaaaaaeIeIeIaaaaaaememememafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafaaagagagagagagagagagagafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafaaagagagagagagagagagaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafaaagagagagagagagagagaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafagagagagagagagagagagaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafaaaaaaaaaaeGaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafaaemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafaaemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafaaemaaaaaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafaaememememememememaaaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafaaaaaaaaaaaaeGeGeGaajOjOkCdWdWaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememaadWmhdWdWdWaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememeldWdWdWdWdWaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememaadWdWdWdWezaadWdWaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememaadWdWdWezezaaevevaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememaaaaaaaaaaaaaadWdWaaaaaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememfbemememeJmjdWdWdWdWmkeLememememfbafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememfbemememeJmlmmmmmmmmmneLememememfbafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememfbemememmgjOjOjOjOjOjOkCememememfbafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaaaaaaaemememememememememememememememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememememememememememememememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaemememememememememememememaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaemememememememememememaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaemememememememememaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaemememememememaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaaaemememaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafivemememixafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafivemememixafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+"}
+
+(1,1,3) = {"
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememememememememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaememeomomomoeoememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaememeokykykyeoememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemiFePkykykyePiFemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemiFePkykykyePiFemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemiFitkykykyitiFemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemiFitkykykyitiFemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemiFjckykykyjciFemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemeNeNkykykyeNeNemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaiFememkykykyiFememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaiFememkykykyemiFemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemiFemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemiFemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaememiFkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkympkyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaitememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemitemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememmpkykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemitemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemitemkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykymaemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaememjckykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyjcememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemeNemmakykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaememjckykykyeNemjcaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemeNemmqkykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemeNemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemeNemkykymaemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkymakyemeNemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemeNemkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkymakyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaememeNkykykyemeNemaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaemememkykykyemememaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf
+"}
