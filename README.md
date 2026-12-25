@@ -19,7 +19,7 @@ Its art is deliberately minimal; the map is named for the city's police.
 | **Contents** | 13 source files · 1 map · 10 icon sheets · 1 sound |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/zombies
+https://atomixentertainment.org/zombies
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
